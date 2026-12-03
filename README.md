@@ -1,2 +1,2 @@
 # Infowik
-my owner site like Wiki
+my own site like Wiki
